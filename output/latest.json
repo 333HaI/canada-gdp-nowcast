@@ -1,48 +1,92 @@
 {
-  "vintage": "2026-11-27",
-  "previous_vintage": "2026-11-20",
+  "vintage": "2026-12-04",
+  "previous_vintage": "2026-11-27",
   "nowcast": [
     {
-      "quarter": "2026Q3",
-      "qoq": 0.3690927865128927,
-      "nowcast": 1.4873233368073002,
-      "sd_qoq": 0.18687964412301705,
-      "lo68": 0.73568839193352,
-      "hi68": 2.244566573036133,
-      "lo90": 0.2471173370932611,
-      "hi90": 2.7428725300473245
-    },
-    {
       "quarter": "2026Q4",
-      "qoq": 0.20788224532128635,
-      "nowcast": 0.8349957860184887,
-      "sd_qoq": 0.4567585024418224,
-      "lo68": -0.9805404369500503,
-      "hi68": 2.683820130245773,
-      "lo90": -2.150220476979925,
-      "hi90": 3.9112854901663052
+      "qoq": -0.06525006090347252,
+      "nowcast": -0.2606599341119842,
+      "sd_qoq": 0.40292612447840265,
+      "lo68": -1.846511648150706,
+      "hi68": 1.3508141566873633,
+      "lo90": -2.87002756082384,
+      "hi90": 2.418807572588988
     }
   ],
   "news": {
-    "2026Q3": {
-      "prev": 1.4995991883831605,
-      "post": 1.4873233368073002,
-      "items": [
-        {
-          "series": "(revisions)",
-          "impact_ann": -0.012275851575860317,
-          "name": "(revisions)"
-        }
-      ]
-    },
     "2026Q4": {
-      "prev": 0.8940138665487707,
-      "post": 0.8349957860184887,
+      "prev": 0.8028363805198779,
+      "post": -0.2606599341119842,
       "items": [
         {
+          "series": "gdp_m",
+          "impact_ann": -0.6643871502601355,
+          "name": "Real GDP by industry, all industries"
+        },
+        {
+          "series": "gdp_goods",
+          "impact_ann": -0.5148319524345347,
+          "name": "Real GDP, goods-producing industries"
+        },
+        {
+          "series": "lfs_hours",
+          "impact_ann": 0.2078375636371483,
+          "name": "LFS total actual hours worked"
+        },
+        {
+          "series": "us_payrolls",
+          "impact_ann": -0.1675870406554055,
+          "name": "US nonfarm payrolls"
+        },
+        {
+          "series": "bcpi",
+          "impact_ann": -0.09821427910316184,
+          "name": "BoC commodity price index"
+        },
+        {
+          "series": "gdp_ip",
+          "impact_ann": 0.06806038197840272,
+          "name": "Real GDP, industrial production"
+        },
+        {
+          "series": "goc_2y",
+          "impact_ann": 0.05947967223918385,
+          "name": "GoC 2-year benchmark yield"
+        },
+        {
+          "series": "goc_10y",
+          "impact_ann": 0.03352568088921368,
+          "name": "GoC 10-year benchmark yield"
+        },
+        {
           "series": "(revisions)",
-          "impact_ann": -0.05901808053028195,
+          "impact_ann": 0.032740454062980304,
           "name": "(revisions)"
+        },
+        {
+          "series": "gdp_q",
+          "impact_ann": -0.014007838675490129,
+          "name": "Real GDP, expenditure-based (quarterly)"
+        },
+        {
+          "series": "lfs_emp",
+          "impact_ann": -0.009437503837105647,
+          "name": "LFS employment, 15+"
+        },
+        {
+          "series": "ceer",
+          "impact_ann": 0.00234556568893031,
+          "name": "Nominal CEER (monthly)"
+        },
+        {
+          "series": "policy_rate",
+          "impact_ann": 0.0013097979693321889,
+          "name": "Target for the overnight rate"
+        },
+        {
+          "series": "gdp_services",
+          "impact_ann": -0.00032966613121072707,
+          "name": "Real GDP, services-producing industries"
         }
       ]
     }

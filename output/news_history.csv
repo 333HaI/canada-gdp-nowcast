@@ -51,3 +51,17 @@ vintage,quarter,previous_vintage,series,name,impact_ann,impact_qoq
 2026-11-20,2026Q4,2026-11-13,housing_starts,"Housing starts, all areas (SAAR)",0.0052,0.0013
 2026-11-27,2026Q3,2026-11-20,(revisions),(revisions),-0.0123,-0.0030
 2026-11-27,2026Q4,2026-11-20,(revisions),(revisions),-0.0590,-0.0146
+2026-12-04,2026Q4,2026-11-27,gdp_m,"Real GDP by industry, all industries",-0.6644,-0.1656
+2026-12-04,2026Q4,2026-11-27,gdp_goods,"Real GDP, goods-producing industries",-0.5148,-0.1284
+2026-12-04,2026Q4,2026-11-27,lfs_hours,LFS total actual hours worked,0.2078,0.0518
+2026-12-04,2026Q4,2026-11-27,us_payrolls,US nonfarm payrolls,-0.1676,-0.0418
+2026-12-04,2026Q4,2026-11-27,bcpi,BoC commodity price index,-0.0982,-0.0245
+2026-12-04,2026Q4,2026-11-27,gdp_ip,"Real GDP, industrial production",0.0681,0.0170
+2026-12-04,2026Q4,2026-11-27,goc_2y,GoC 2-year benchmark yield,0.0595,0.0148
+2026-12-04,2026Q4,2026-11-27,goc_10y,GoC 10-year benchmark yield,0.0335,0.0084
+2026-12-04,2026Q4,2026-11-27,(revisions),(revisions),0.0327,0.0082
+2026-12-04,2026Q4,2026-11-27,gdp_q,"Real GDP, expenditure-based (quarterly)",-0.0140,-0.0035
+2026-12-04,2026Q4,2026-11-27,lfs_emp,"LFS employment, 15+",-0.0094,-0.0024
+2026-12-04,2026Q4,2026-11-27,ceer,Nominal CEER (monthly),0.0023,0.0006
+2026-12-04,2026Q4,2026-11-27,policy_rate,Target for the overnight rate,0.0013,0.0003
+2026-12-04,2026Q4,2026-11-27,gdp_services,"Real GDP, services-producing industries",-0.0003,-0.0001
