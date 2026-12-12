@@ -4,7 +4,7 @@ Nowcast of Canadian real GDP growth (expenditure-based, q/q at an annual
 rate), re-estimated every Friday with a mixed-frequency dynamic factor model.
 
 <!-- nowcast:start (rewritten by the weekly job) -->
-Nowcast as of 2026-12-04: 2026Q4 -0.3% (68%: -1.8 to 1.4).
+Nowcast as of 2026-12-12: 2026Q4 -0.3% (68%: -1.8 to 1.2).
 
 Live record: 2026Q3 came in at 2.2% (first release), last nowcast 1.5%.
 

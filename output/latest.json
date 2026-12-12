@@ -1,92 +1,42 @@
 {
-  "vintage": "2026-12-04",
-  "previous_vintage": "2026-11-27",
+  "vintage": "2026-12-12",
+  "previous_vintage": "2026-12-04",
   "nowcast": [
     {
       "quarter": "2026Q4",
-      "qoq": -0.06525006090347252,
-      "nowcast": -0.2606599341119842,
-      "sd_qoq": 0.40292612447840265,
-      "lo68": -1.846511648150706,
-      "hi68": 1.3508141566873633,
-      "lo90": -2.87002756082384,
-      "hi90": 2.418807572588988
+      "qoq": -0.08134456738872609,
+      "nowcast": -0.32484948813216175,
+      "sd_qoq": 0.3860806017960629,
+      "lo68": -1.843929563620339,
+      "hi68": 1.2177401295115242,
+      "lo90": -2.824894717840576,
+      "hi90": 2.2395149530907377
     }
   ],
   "news": {
     "2026Q4": {
-      "prev": 0.8028363805198779,
-      "post": -0.2606599341119842,
+      "prev": -0.26623565786637604,
+      "post": -0.32484948813216175,
       "items": [
         {
-          "series": "gdp_m",
-          "impact_ann": -0.6643871502601355,
-          "name": "Real GDP by industry, all industries"
-        },
-        {
-          "series": "gdp_goods",
-          "impact_ann": -0.5148319524345347,
-          "name": "Real GDP, goods-producing industries"
-        },
-        {
-          "series": "lfs_hours",
-          "impact_ann": 0.2078375636371483,
-          "name": "LFS total actual hours worked"
-        },
-        {
-          "series": "us_payrolls",
-          "impact_ann": -0.1675870406554055,
-          "name": "US nonfarm payrolls"
-        },
-        {
-          "series": "bcpi",
-          "impact_ann": -0.09821427910316184,
-          "name": "BoC commodity price index"
-        },
-        {
-          "series": "gdp_ip",
-          "impact_ann": 0.06806038197840272,
-          "name": "Real GDP, industrial production"
-        },
-        {
-          "series": "goc_2y",
-          "impact_ann": 0.05947967223918385,
-          "name": "GoC 2-year benchmark yield"
-        },
-        {
-          "series": "goc_10y",
-          "impact_ann": 0.03352568088921368,
-          "name": "GoC 10-year benchmark yield"
+          "series": "exports",
+          "impact_ann": -0.09282594232124934,
+          "name": "Merchandise exports, BOP basis"
         },
         {
           "series": "(revisions)",
-          "impact_ann": 0.032740454062980304,
+          "impact_ann": -0.057911223027195154,
           "name": "(revisions)"
         },
         {
-          "series": "gdp_q",
-          "impact_ann": -0.014007838675490129,
-          "name": "Real GDP, expenditure-based (quarterly)"
+          "series": "permits",
+          "impact_ann": 0.05534041417620379,
+          "name": "Building permits, total value"
         },
         {
-          "series": "lfs_emp",
-          "impact_ann": -0.009437503837105647,
-          "name": "LFS employment, 15+"
-        },
-        {
-          "series": "ceer",
-          "impact_ann": 0.00234556568893031,
-          "name": "Nominal CEER (monthly)"
-        },
-        {
-          "series": "policy_rate",
-          "impact_ann": 0.0013097979693321889,
-          "name": "Target for the overnight rate"
-        },
-        {
-          "series": "gdp_services",
-          "impact_ann": -0.00032966613121072707,
-          "name": "Real GDP, services-producing industries"
+          "series": "imports",
+          "impact_ann": 0.0367829209064549,
+          "name": "Merchandise imports, BOP basis"
         }
       ]
     }
