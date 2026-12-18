@@ -1,42 +1,52 @@
 {
-  "vintage": "2026-12-12",
-  "previous_vintage": "2026-12-04",
+  "vintage": "2026-12-18",
+  "previous_vintage": "2026-12-12",
   "nowcast": [
     {
       "quarter": "2026Q4",
-      "qoq": -0.08134456738872609,
-      "nowcast": -0.32484948813216175,
-      "sd_qoq": 0.3860806017960629,
-      "lo68": -1.843929563620339,
-      "hi68": 1.2177401295115242,
-      "lo90": -2.824894717840576,
-      "hi90": 2.2395149530907377
+      "qoq": -0.00020224619627629004,
+      "nowcast": -0.0008089815128342615,
+      "sd_qoq": 0.36721885666927095,
+      "lo68": -1.4509150259592873,
+      "hi68": 1.470634729749043,
+      "lo90": -2.387921058385456,
+      "hi90": 2.44468013362531
     }
   ],
   "news": {
     "2026Q4": {
-      "prev": -0.26623565786637604,
-      "post": -0.32484948813216175,
+      "prev": -0.3291237642553346,
+      "post": -0.0008089815128342615,
       "items": [
         {
-          "series": "exports",
-          "impact_ann": -0.09282594232124934,
-          "name": "Merchandise exports, BOP basis"
+          "series": "mfg_sales",
+          "impact_ann": 0.3435238975847252,
+          "name": "Real manufacturing sales (2017 $)"
+        },
+        {
+          "series": "housing_starts",
+          "impact_ann": 0.06914596085174245,
+          "name": "Housing starts, all areas (SAAR)"
+        },
+        {
+          "series": "retail_sales",
+          "impact_ann": -0.05013380139214752,
+          "name": "Retail sales (nominal)"
         },
         {
           "series": "(revisions)",
-          "impact_ann": -0.057911223027195154,
+          "impact_ann": -0.023846117043630245,
           "name": "(revisions)"
         },
         {
-          "series": "permits",
-          "impact_ann": 0.05534041417620379,
-          "name": "Building permits, total value"
+          "series": "us_ip",
+          "impact_ann": -0.01101135424295814,
+          "name": "US industrial production"
         },
         {
-          "series": "imports",
-          "impact_ann": 0.0367829209064549,
-          "name": "Merchandise imports, BOP basis"
+          "series": "wholesale_vol",
+          "impact_ann": 0.0006361969847680222,
+          "name": "Wholesale sales, volume"
         }
       ]
     }

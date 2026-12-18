@@ -69,3 +69,9 @@ vintage,quarter,previous_vintage,series,name,impact_ann,impact_qoq
 2026-12-12,2026Q4,2026-12-04,(revisions),(revisions),-0.0579,-0.0145
 2026-12-12,2026Q4,2026-12-04,permits,"Building permits, total value",0.0553,0.0139
 2026-12-12,2026Q4,2026-12-04,imports,"Merchandise imports, BOP basis",0.0368,0.0092
+2026-12-18,2026Q4,2026-12-12,mfg_sales,Real manufacturing sales (2017 $),0.3435,0.0860
+2026-12-18,2026Q4,2026-12-12,housing_starts,"Housing starts, all areas (SAAR)",0.0691,0.0173
+2026-12-18,2026Q4,2026-12-12,retail_sales,Retail sales (nominal),-0.0501,-0.0126
+2026-12-18,2026Q4,2026-12-12,(revisions),(revisions),-0.0238,-0.0060
+2026-12-18,2026Q4,2026-12-12,us_ip,US industrial production,-0.0110,-0.0028
+2026-12-18,2026Q4,2026-12-12,wholesale_vol,"Wholesale sales, volume",0.0006,0.0002
